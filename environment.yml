@@ -1,0 +1,21 @@
+name: face_recognition
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - numpy<1.231
+  - conda-forge::m2w64-toolchain
+  - cython
+  - pip:
+    - cython_bbox
+    - opencv-python==4.7.0.72
+    - scikit-image==0.20.0
+    - onnx==1.14.0
+    - onnxruntime==1.14.1
+    - gdown==4.7.1
+    - fastapi
+    - uvicorn
+    - python-multipart
+    - lap
